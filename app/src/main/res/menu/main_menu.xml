@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/action_favorite_filter"
+        android:icon="@android:drawable/btn_star_big_off"
+        android:title="Favorit"
+        app:showAsAction="ifRoom" />
+    <item
+        android:id="@+id/action_list"
+        android:icon="@android:drawable/ic_menu_sort_by_size"
+        android:title="List View"
+        app:showAsAction="ifRoom" />
+    <item
+        android:id="@+id/action_grid"
+        android:icon="@android:drawable/ic_dialog_dialer"
+        android:title="Grid View"
+        app:showAsAction="ifRoom" />
+</menu>

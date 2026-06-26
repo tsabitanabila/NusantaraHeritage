@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Nusantara Heritage</string>
+    <string name="label_description">Deskripsi Lengkap</string>
+    <string name="label_origin_year">Asal Tahun: %1$d</string>
+    <string name="label_rarity">Tingkat Kelangkaan: %1$s</string>
+    <string name="btn_add_favorite">Tambah ke Favorit</string>
+    <string name="btn_remove_favorite">Hapus dari Favorit</string>
+    <string name="btn_share">Bagikan Warisan Budaya</string>
+    <string name="btn_open_location">LIHAT DI GOOGLE MAPS</string>
+    <string name="btn_source_article">BACA ARTIKEL LENGKAP</string>
+    <string name="favorite_status_added">Warisan ini ada di daftar Favorit Anda ❤️</string>
+    <string name="favorite_status_not_added">Tambahkan ke daftar favorit Anda</string>
+    <string name="favorite_empty_status">Belum ada warisan yang difavoritkan</string>
+
+    <string name="favorite_status_main">Status Favorit: %1$s (%2$s)</string>
+    <string name="status_yes">Ya</string>
+    <string name="status_no">Tidak</string>
+    <string name="share_message">Eksplorasi kekayaan budaya Indonesia: %1$s. Lihat detailnya di aplikasi Nusantara Heritage!</string>
+    <string name="share_title">Bagikan melalui</string>
+
+    <string name="splash_tagline">Eksplorasi Kekayaan Budaya Indonesia</string>
+
+    <string-array name="heritage_names">
+        <item>Reog Ponorogo</item>
+        <item>Tari Kecak</item>
+        <item>Rumah Gadang</item>
+        <item>Tongkonan</item>
+        <item>Sasando</item>
+        <item>Pencak Silat</item>
+        <item>Tenun Ikat Sumba</item>
+        <item>Noken Papua</item>
+        <item>Kapal Pinisi</item>
+        <item>Batik Indonesia</item>
+    </string-array>
+
+    <string-array name="heritage_categories">
+        <item>Seni Pertunjukan</item>
+        <item>Tari Tradisional</item>
+        <item>Arsitektur Tradisional</item>
+        <item>Arsitektur Tradisional</item>
+        <item>Alat Musik Tradisional</item>
+        <item>Seni Bela Diri</item>
+        <item>Kerajinan Tradisional</item>
+        <item>Kerajinan Tradisional</item>
+        <item>Budaya Maritim</item>
+        <item>Warisan Budaya</item>
+    </string-array>
+
+    <string-array name="heritage_locations">
+        <item>Ponorogo, Jawa Timur</item>
+        <item>Uluwatu, Bali</item>
+        <item>Sumatera Barat</item>
+        <item>Tana Toraja, Sulawesi Selatan</item>
+        <item>Pulau Rote, NTT</item>
+        <item>Seluruh Indonesia</item>
+        <item>Sumba, NTT</item>
+        <item>Papua</item>
+        <item>Bulukumba, Sulawesi Selatan</item>
+        <item>Seluruh Indonesia</item>
+    </string-array>
+
+    <string-array name="heritage_years">
+        <item>1920</item>
+        <item>1930</item>
+        <item>1850</item>
+        <item>1880</item>
+        <item>1950</item>
+        <item>1948</item>
+        <item>1890</item>
+        <item>2012</item>
+        <item>2017</item>
+        <item>2009</item>
+    </string-array>
+
+    <string-array name="heritage_descriptions">
+        <item>Reog Ponorogo adalah kesenian tradisional yang berasal dari Jawa Timur. Pertunjukan ini menampilkan tarian topeng Singa Barong yang sangat besar dan berat, yang ditarikan hanya dengan kekuatan gigi penarinya. Reog sering dihubungkan dengan legenda Kerajaan Kediri dan merupakan simbol keberanian serta kekuatan masyarakat Ponorogo.</item>
+        <item>Tari Kecak adalah pertunjukan tari seni khas Bali yang paling ikonik. Tarian ini dibawakan oleh puluhan penari laki-laki yang duduk melingkar dan menyerukan irama \"cak\" secara konstan sambil mengangkat kedua tangan. Pertunjukan ini biasanya menceritakan kisah Ramayana dan sering dipentaskan saat matahari terbenam di Pura Uluwatu.</item>
+        <item>Rumah Gadang merupakan rumah adat suku Minangkabau yang memiliki arsitektur unik dengan bentuk atap melengkung menyerupai tanduk kerbau. Konstruksi rumah ini dirancang tahan gempa dan melambangkan kejayaan serta filosofi masyarakat Minang yang sangat menghargai peran perempuan dalam garis keturunan (matrilineal).</item>
+        <item>Tongkonan adalah rumah tradisional masyarakat suku Toraja yang memiliki bentuk atap menyerupai perahu atau tanduk kerbau yang menjulang tinggi. Bagian depan rumah biasanya dihiasi dengan susunan tanduk kerbau yang menunjukkan status sosial pemiliknya. Rumah ini bukan sekadar tempat tinggal, melainkan pusat kehidupan sosial dan ritual adat.</item>
+        <item>Sasando adalah alat musik petik tradisional yang berasal dari Pulau Rote, Nusa Tenggara NTT. Keunikan sasando terletak pada resonatornya yang terbuat dari anyaman daun lontar. Suaranya yang jernih dan melankolis menyerupai kombinasi gitar, harpa, dan kecapi, menjadikannya salah satu instrumen musik paling eksotis di dunia.</item>
+        <item>Pencak Silat adalah seni bela diri asli Indonesia yang telah diakui oleh UNESCO sebagai Warisan Budaya Tak Benda Dunia. Gerakannya yang indah namun mematikan menggabungkan unsur pertahanan diri, seni musik, dan olahraga. Setiap daerah di Indonesia memiliki aliran atau \"perguruan\" dengan ciri khas gerakan yang berbeda-beda.</item>
+        <item>Tenun Ikat Sumba dikenal dengan proses pembuatannya yang rumit dan membutuhkan waktu berbulan-bulan hingga bertahun-tahun. Motifnya menceritakan tentang siklus kehidupan, hewan-hewan sakral, dan status sosial dalam masyarakat Sumba. Warna-warnanya dihasilkan dari bahan alami seperti akar mengkudu dan daun nila.</item>
+        <item>Noken adalah tas tradisional masyarakat Papua yang dibuat dari serat kayu atau dedaunan. Cara membawanya sangat unik, yaitu dengan disampirkan di dahi dan menjuntai ke punggung. Noken melambangkan kemandirian, kedewasaan, dan hubungan harmonis antara manusia dengan alam Papua yang subur.</item>
+        <item>Kapal Pinisi adalah kapal layar tradisional suku Bugis dan Makassar yang dibangun tanpa menggunakan paku besi. Keahlian membangun kapal ini telah diturunkan secara lisan selama berabad-abad. Pinisi dikenal karena ketangguhannya mengarungi samudra dan telah menjadi identitas budaya maritim Indonesia di mata dunia.</item>
+        <item>Batik merupakan seni menghias kain menggunakan teknik rintang warna dengan lilin (malam). Setiap motif batik memiliki filosofi mendalam, seperti motif Parang yang melambangkan pantang menyerah. Batik telah menjadi busana nasional Indonesia dan diakui secara global sebagai identitas budaya bangsa yang luhur.</item>
+    </string-array>
+
+    <string-array name="heritage_maps_urls">
+        <item>https://maps.app.goo.gl/9yGZ3pE2uW9yGZ3pE2</item>
+        <item>https://share.google/CapIJuBP4OXGguMei</item>
+        <item>https://maps.app.goo.gl/VSuXvV9Fm7y</item>
+        <item>https://maps.app.goo.gl/n8XqX9p1M2v</item>
+        <item>https://maps.app.goo.gl/jR3XvV9Fm7y</item>
+        <item>https://maps.app.goo.gl/kL3XvV9Fm7y</item>
+        <item>https://maps.app.goo.gl/mO3XvV9Fm7y</item>
+        <item>https://maps.app.goo.gl/pQ3XvV9Fm7y</item>
+        <item>https://maps.app.goo.gl/rS3XvV9Fm7y</item>
+        <item>https://maps.app.goo.gl/tU3XvV9Fm7y</item>
+    </string-array>
+
+    <string-array name="heritage_article_urls">
+        <item>https://id.wikipedia.org/wiki/Reog_(Ponorogo)</item>
+        <item>https://id.wikipedia.org/wiki/Kecak</item>
+        <item>https://id.wikipedia.org/wiki/Rumah_Gadang</item>
+        <item>https://id.wikipedia.org/wiki/Tongkonan</item>
+        <item>https://id.wikipedia.org/wiki/Sasando</item>
+        <item>https://id.wikipedia.org/wiki/Pencak_silat</item>
+        <item>https://id.wikipedia.org/wiki/Tenun_ikat_Sumba</item>
+        <item>https://id.wikipedia.org/wiki/Noken</item>
+        <item>https://id.wikipedia.org/wiki/Pinisi</item>
+        <item>https://id.wikipedia.org/wiki/Batik</item>
+    </string-array>
+
+    <integer-array name="heritage_images">
+        <item>@drawable/reog</item>
+        <item>@drawable/kecak</item>
+        <item>@drawable/gadang</item>
+        <item>@drawable/tongkonan</item>
+        <item>@drawable/sasando</item>
+        <item>@drawable/silat</item>
+        <item>@drawable/tenun</item>
+        <item>@drawable/noken</item>
+        <item>@drawable/pinisi</item>
+        <item>@drawable/batik</item>
+    </integer-array>
+</resources>
